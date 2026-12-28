@@ -1,37 +1,79 @@
-# COSMOS — An Atlas of the Unknown
 
-A dark-themed, responsive observatory landing page built as Level 1 for the Cognifyz Technologies Front-End Development internship. The site presents astronomy content in a single-page layout with glassmorphism navigation, structured cards, and a mobile hamburger drawer.
+# COSMOS — An Atlas of the Unknown 🌌
 
-## What Is Inside
+A space-inspired interactive website built as part of the **Cognifyz Technologies Front-End Development Internship**.
 
-- **Fixed Glassmorphism Header (`#home` trigger):** Keeps brand identity (`COSMOS`), section navigation links, an `Explore ↗` callout, and a responsive hamburger button accessible while scrolling.
-- **Hero Section (`#home`):** Full-width dark backdrop (`./images/universe_image.jpg`) with a gradient scrim, entry label, headline, short overview, and a primary CTA linking to `#solar-system`.
-- **Our Little Corner of Infinity (`#solar-system`):** A 2-column card grid covering The Sun, The Inner Worlds, The Outer Giants, and Beyond the Planets using `./images/*.jpg` assets with `16 / 9` aspect ratios and custom framing (`object-position: 42% 50%` on the Sun).
-- **Where Imagination Meets Reality (`#deep-space`):** A 3-column showcase for Nebulae, Galaxies, and Black Holes, mixing `object-fit: cover` and `object-fit: contain` depending on asset proportions.
-- **Small Facts. Endless Questions. (`#field-notes`):** A 2-column numbered grid (01–06) layered over `./images/cosmic_web.jpg` covering planetary rotation, neutron stars, light-travel time, gravitational time dilation, vacuum acoustics, and star counts.
-- **Footer:** Multi-column summary bar with tagline, atlas label, and copyright line.
+COSMOS takes visitors on an exploration of our universe, from the Solar System to distant galaxies, cosmic mysteries, and fascinating astronomical discoveries.
 
-## Technical Implementation
+## 🚀 Project Overview
 
-- **Markup & Styling:** Single-file `index.html` combining semantic sections (`<header>`, `<main>`, `<section>`, `<article>`, `<footer>`), utility/layout classes inside `<style>`, and targeted inline styles for section backgrounds and spacing.
-- **Responsive Behavior:**
-  - `@media (max-width: 900px)`: Collapses `#nav-links` into a fixed dropdown menu controlled by `.is-open` and reveals `.hamburger-btn`.
-  - `@media (max-width: 700px)`: Stacks `.solar-grid`, `.deep-grid`, and `.field-grid` into single-column layouts.
-- **Interactivity:** Inline `<script>` toggles `.is-open` on `#nav-links`, swaps button glyphs (`☰` / `✕`), updates `aria-expanded`, and auto-closes the drawer when a navigation link is clicked.
-- **Scrollbar Styling:** Hides WebKit scrollbars on `html` and `body` via `::-webkit-scrollbar { display: none; }`.
+COSMOS is progressively developed through four internship levels, with each level introducing new front-end concepts and functionality.
 
-## Project Structure
+## 📌 Completed Levels
+
+### Level 1 — Beginner
+
+- **Task 1:** Created a basic HTML webpage with structured content.
+- **Task 2:** Applied inline CSS styling to enhance the webpage's appearance.
+
+### Level 2 — Intermediate
+
+- **Task 3:** Implemented responsive design for different screen sizes.
+- **Task 4:** Added interactive functionality using JavaScript.
+
+**Key Features:**
+- Responsive navigation with a hamburger menu.
+- Two distinct visual themes: Default Atmosphere and Dark Atmosphere.
+- Dynamic content switching between themes.
+- Different text and images for each atmosphere.
+- Interactive theme toggle with restore functionality.
+- Responsive layouts for desktop, tablet, and mobile screens.
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Git & GitHub
+
+## 📂 Project Structure
 
 ```text
-level-1/
-├── index.html
-└── images/
-    ├── universe_image.jpg
-    ├── sun.jpg
-    ├── the_inner_world.jpg
-    ├── outer_world.jpg
-    ├── beyond_the_planets.jpg
-    ├── nebulae.jpg
-    ├── galaxies.jpg
-    ├── black-holes.jpg
-    └── cosmic_web.jpg
+COSMOS/
+│
+├── Level-1/
+│
+├── Level-2/
+│   ├── images/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+└── README.md
+```
+
+## 🎨 Preview
+
+COSMOS features a cosmic editorial design with immersive space imagery, carefully styled typography, and interactive visual experiences.
+
+## 📈 Internship Progress
+
+| Level | Status |
+|---|---|
+| Level 1 — Beginner | Completed |
+| Level 2 — Intermediate | Completed |
+| Level 3 — Advanced | Upcoming |
+| Level 4 — Expert | Upcoming |
+
+**Progress: 4 out of 8 tasks completed.**
+
+## 👩‍💻 Developed By
+
+**Kritika Gupta**
+
+Front-End Development Internship  
+Cognifyz Technologies
+
+---
+
+*Exploring the universe, one line of code at a time.* ✨
